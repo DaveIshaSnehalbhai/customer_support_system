@@ -1,0 +1,13 @@
+aastra_db:
+  collection_name: "chatbotecom"
+
+embedding_model:
+  provider: "google"
+  model_name: "models/gemini-embedding-001"
+
+retriever:
+  top_k: 3
+
+llm:
+  provider: "google"
+  model_name: "gemini-3.1-flash-lite"
